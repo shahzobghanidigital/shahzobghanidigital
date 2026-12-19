@@ -102,7 +102,7 @@ Let's Connect
 
 Interested in connecting with product professionals, technology leaders, founders, recruiters, and teams building innovative software products and AI solutions.
 
-GitHub: [Explore my repositories](https://github.com/shahzobghanidigital
+GitHub: https://github.com/shahzobghanidigital
 
 LinkedIn: https://www.linkedin.com/in/skg-productmanager/
 
