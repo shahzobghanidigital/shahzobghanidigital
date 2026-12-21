@@ -1,6 +1,6 @@
 Muhammad Shahzeb Ghani
 
-Product Designer | AI Product Manager | Pre-Sales Solutions Architect & Consultant
+AI Product Manager - Product Experience Architect - Product Growth Expert
 
 I work across product design, AI product management, and pre-sales solutions architecture, bringing together customer understanding, business requirements, product thinking, and technology to shape and deliver software products and AI-powered solutions.
 
